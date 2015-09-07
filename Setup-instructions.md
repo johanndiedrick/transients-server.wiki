@@ -14,9 +14,6 @@ git clone https://github.com/jdiedrick/transients-server
 cd transients-server
 git fetch --all
 
-//install supervisor
-sudo easy_install supervisor
-
 //install python
 sudo yum install python-setuptools
 
@@ -29,3 +26,16 @@ source env/bin/activate
 
 //install tranisents requirements
 pip install -r requirements.txt
+
+//install supervisor
+sudo easy_install supervisor
+
+//configurate your supervisord config file
+echo_supervisord_conf > supervisord.conf
+supervisord -c supervisord.conf
+
+//install nginx
+sudo yum install nginx
+update file with config
+
+change dns
