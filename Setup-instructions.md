@@ -1,10 +1,11 @@
 After creating your new EC2 Sever, run the following commands:
 
 //create directories
-mkdir transients
-cd transients
-mkdir dev
-cd dev
+
+    mkdir transients
+    cd transients
+    mkdir dev
+    cd dev
 
 //setup git
 sudo yum install git
