@@ -113,3 +113,13 @@ update file with config
 
 
 change dns to point to your server/ip address
+
+** references **
+
+https://gist.github.com/didip/802561
+
+http://thegoodbits.sulpy.com/blog/2013/07/13/how-to-build-a-resilient-aws-ec2-linux-instance-utilizing-nginx-and-node-dot-js/
+
+https://serversforhackers.com/monitoring-processes-with-supervisord
+
+https://gist.github.com/jhjguxin/6208474
