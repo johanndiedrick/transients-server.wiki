@@ -44,6 +44,7 @@ After creating your new EC2 Sever, run the following commands:
     supervisord -c supervisord.conf
 
 add the following to the config file
+
     [program:transients]
     command=/home/ec2-user/transients/dev/transients-server/env/bin/python /home/ec2-user/transients/dev/transients-server/transients.py
 
@@ -111,4 +112,4 @@ update file with config
 
 
 
-change dns
+change dns to point to your server/ip address
