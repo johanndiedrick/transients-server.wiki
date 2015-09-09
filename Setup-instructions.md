@@ -43,6 +43,10 @@ After creating your new EC2 Sever, run the following commands:
     echo_supervisord_conf > supervisord.conf
     supervisord -c supervisord.conf
 
+add the following to the config file
+    [program:transients]
+    command=/home/ec2-user/transients/dev/transients-server/env/bin/python /home/ec2-user/transients/dev/transients-server/transients.py
+
 //install nginx
 
     sudo yum install nginx
